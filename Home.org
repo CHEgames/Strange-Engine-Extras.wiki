@@ -1,8 +1,8 @@
 
-      bool |useBottomNoise 
-      float |bottomHeight  
-      float |bottomIntensity     
-      bool |useBottomStretch   
+      bool | useBottomNoise 
+      float | bottomHeight  
+      float | bottomIntensity     
+      bool | useBottomStretch   
 
       Color Palette
       ResolutionMode resolutionMode 
